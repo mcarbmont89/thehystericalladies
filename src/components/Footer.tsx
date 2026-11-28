@@ -60,7 +60,7 @@ export default function Footer({ content }: Props) {
 
         {/* Middle column */}
         <div className="md:absolute md:left-[38.2%] md:top-[80px]">
-          <p className="text-[14px] font-semibold uppercase">Connect</p>
+          <p className="text-[14px] font-black uppercase">Connect</p>
           <p className="mt-5 text-[16px] leading-[25px]">
             <a href="tel:+447737135135" className="underline underline-offset-2">+44 7737 135135</a>
           </p>

@@ -4,6 +4,7 @@ import type { Metadata } from 'next'
 import NavBar from '@/components/NavBar'
 import Footer from '@/components/Footer'
 import fr from '@/data/fr'
+import OriginalContactForm from '@/components/OriginalContactForm'
 
 export const metadata: Metadata = {
   title: fr.meta.title,
@@ -165,7 +166,7 @@ export default function HomePage() {
           <div className="relative mx-auto max-w-[1224px] px-4 xl:px-0 pt-12 pb-12 md:pt-[86px] md:pb-0 flex flex-col items-center text-center">
             <SectionTitle><span id="contact-title">Contact</span></SectionTitle>
             <p className="mt-3 md:mt-[8px] text-[16px] text-white">Questions par rapport à nos tournées.</p>
-            <HomeContactForm />
+            <div className="mt-6 md:mt-[46px] w-full flex justify-center"><OriginalContactForm idPrefix="home" /></div>
           </div>
         </section>
 
@@ -173,31 +174,5 @@ export default function HomePage() {
 
       <Footer content={c} />
     </>
-  )
-}
-
-function HomeContactForm() {
-  const field = 'w-full h-[50px] px-4 bg-transparent border border-white/80 rounded-[8px] text-[16px] text-white placeholder:text-white/50 focus:outline-none focus:border-white'
-  const label = 'block text-left text-[14px] text-white mb-[6px]'
-  return (
-    <form action="mailto:manager@hystericalladies.net" method="post" encType="text/plain"
-      className="mt-6 md:mt-[46px] w-full max-w-[606px] bg-[#080808] rounded-[16px] px-[30px] pt-[30px] pb-[30px] text-left">
-      <label className={label} htmlFor="home-name">Votre Nom</label>
-      <input id="home-name" name="nom" type="text" placeholder="Nom" className={field} />
-
-      <label className={`${label} mt-[22px]`} htmlFor="home-email">Votre mail*</label>
-      <input id="home-email" name="mail" type="email" required placeholder="example@email.com" className={field} />
-
-      <label className={`${label} mt-[22px]`} htmlFor="home-message">Votre message ici*</label>
-      <textarea id="home-message" name="message" required placeholder="Votre message..."
-        className={`${field} h-[94px] py-3 resize-y`} />
-
-      <div className="mt-[24px] flex justify-center">
-        <button type="submit"
-          className="w-[266px] h-[52px] rounded-full bg-accent text-white text-[16px] hover:brightness-110 transition">
-          Envoyer votre message
-        </button>
-      </div>
-    </form>
   )
 }

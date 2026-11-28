@@ -1,67 +1,43 @@
-import Image from 'next/image'
+/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from 'next'
 import NavBar from '@/components/NavBar'
 import Footer from '@/components/Footer'
-import EventCard from '@/components/EventCard'
+import { Section, Pos, Center, PageTitle } from '@/components/Measured'
 import fr from '@/data/fr'
 
 export const metadata: Metadata = {
-  title: `À venir — ${fr.meta.title}`,
-  description: 'Prochaines représentations du Catalogue des Angoisses Sexuelles.',
+  title: 'Exciting Upcoming Shows Featuring Musical Cabaret and Comedy Acts | The Hysterical Ladies',
+  description: fr.meta.description,
 }
 
+// Measured on hystericalladies.net/a-venir (1234px layout).
 export default function UpcomingPage() {
-  const c = fr
-  const u = c.upcoming
-  const upcoming = u.events.filter(e => e.status === 'upcoming')
-  const past     = u.events.filter(e => e.status === 'past')
-
   return (
     <>
-      <NavBar links={c.nav} currentLang="fr" currentPath="/a-venir" />
-      <main id="main" className="pt-nav">
-
-        <section className="section-red section-pad">
-          <div className="content-wrap grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-            <div className="flex flex-col gap-10">
-              <h1 className="text-display md:text-hero font-black text-on-accent">{u.heading}</h1>
-              {upcoming.length > 0 ? (
-                <div className="flex flex-col gap-8">
-                  {upcoming.map((e, i) => (
-                    <EventCard key={i} event={e} ticketLabel={u.ticketLabel} />
-                  ))}
-                </div>
-              ) : (
-                <p className="text-on-accent/80 text-lg">{u.stayTuned}</p>
-              )}
-            </div>
-            <div className="relative h-80 md:h-[480px]">
-              <Image
-                src="/images/affiche-a3-avec-bandeau-Bae2mZBsZHvou3Oy.jpg"
-                alt="Illustration vintage — dates à venir"
-                fill
-                className="object-contain object-right"
-                sizes="(max-width: 768px) 100vw, 50vw"
-              />
-            </div>
-          </div>
-        </section>
-
-        {past.length > 0 && (
-          <section aria-labelledby="past-heading" className="section-dark section-pad">
-            <div className="content-wrap">
-              <h2 id="past-heading" className="text-xl font-bold text-muted mb-8">Représentations passées</h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                {past.map((e, i) => (
-                  <EventCard key={i} event={e} ticketLabel={u.ticketLabel} />
-                ))}
-              </div>
-            </div>
-          </section>
-        )}
-
+      <NavBar links={fr.nav} currentLang="fr" currentPath="/a-venir" />
+      <main id="main">
+        <Section h={2191} first className="bg-[#080808]" label="Upcoming Projects">
+          <Center y={153}><PageTitle>Upcoming Projects</PageTitle></Center>
+          <Center y={247}>
+            <a href="https://www.instagram.com/thecatalogueofsexualanxieties/" target="_blank" rel="noopener noreferrer"
+              className="text-[18px] font-semibold text-white underline underline-offset-4">
+              STAY TUNED FOR UPDATES!
+            </a>
+          </Center>
+          <Pos x={242} y={312} w={740}>
+            <img src="/images/affiche-a3-avec-bandeau-Bae2mZBsZHvou3Oy.jpg"
+              alt="The Catalogue of Sexual Anxieties — Théâtre Essaïon, Paris, du 7 au 25 janvier 2026"
+              className="block w-full h-auto object-cover" style={{ aspectRatio: '740 / 1057' }} />
+          </Pos>
+          <Center y={1448}>
+            <a href="https://essaion-theatre.com/spectacle/the-catalogue-of-sexual-anxieties/" target="_blank" rel="noopener noreferrer"
+              className="inline-flex items-center justify-center w-[130px] h-[50px] rounded-full bg-[#E21C21] text-[16px] text-white hover:brightness-110">
+              Réserver
+            </a>
+          </Center>
+        </Section>
       </main>
-      <Footer content={c} />
+      <Footer content={fr} />
     </>
   )
 }
