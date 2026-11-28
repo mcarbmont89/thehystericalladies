@@ -160,9 +160,11 @@ export default function HomePage() {
         </section>
 
         {/* 6 — Contact: stage photo background + dark form card */}
-        <section aria-labelledby="contact-title" className="relative overflow-hidden bg-[#1D1E20] md:h-[741px]">
-          <img src={`${IMG}contact-Yyv76eGb06SwQ1PL.png`} alt=""
-            className="absolute inset-0 w-full h-full object-cover object-center" loading="lazy" />
+        <section aria-labelledby="contact-title"
+          className="relative overflow-hidden bg-[#1D1E20] bg-cover bg-center md:bg-fixed md:h-[741px]"
+          style={{ backgroundImage: `url(${IMG}contact-Yyv76eGb06SwQ1PL.png)` }}>
+          {/* Original: fixed background with a #1D1E20 layer at 45% */}
+          <div aria-hidden="true" className="absolute inset-0 bg-[#1D1E20] opacity-[0.45]" />
           <div className="relative mx-auto max-w-[1224px] px-4 xl:px-0 pt-12 pb-12 md:pt-[86px] md:pb-0 flex flex-col items-center text-center">
             <SectionTitle><span id="contact-title">Contact</span></SectionTitle>
             <p className="mt-3 md:mt-[8px] text-[16px] text-white">Questions par rapport à nos tournées.</p>

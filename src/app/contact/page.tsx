@@ -16,7 +16,7 @@ export default function ContactPage() {
     <>
       <NavBar links={fr.nav} currentLang="fr" currentPath="/contact" />
       <main id="main">
-        <Section h={828} first bg="/images/contact-Yyv76eGb06SwQ1PL.png" className="bg-[#1D1E20]" label="Contact">
+        <Section h={828} first fixedBg bg="/images/contact-Yyv76eGb06SwQ1PL.png" overlay={['#1D1E20', 0.45]} className="bg-[#1D1E20]" label="Contact">
           <Center y={167}><PageTitle underline>Contact</PageTitle></Center>
           <Center y={247}><p className="text-[16px] text-white">Questions par rapport à nos tournées.</p></Center>
           <Pos x={314} y={311} w={606}>

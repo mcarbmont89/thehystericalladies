@@ -38,7 +38,7 @@ export default function AboutPage() {
 
         {/* Notre Histoire — fixed red illustration background */}
         <Section h={1537} first fixedBg bg={`${IMG}imagen-de-whatsapp-2024-09-09-a-las-20.21.59_4749e7b8-AQEpOVDo1NUBxpZy.jpg`}
-          className="bg-[#5b0a12]" label="Notre Histoire">
+          overlay={['#1D1E20', 0.42]} className="bg-[#5b0a12]" label="Notre Histoire">
           <Center y={167}><PageTitle>Notre Histoire</PageTitle></Center>
           <Pos x={281} y={314} w={699}>
             <div className="text-center text-[16px] leading-[1.4] text-white [&>p]:mb-[22.4px]">
