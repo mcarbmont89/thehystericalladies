@@ -5,20 +5,20 @@ export default function OriginalContactForm({ idPrefix = 'contact' }: { idPrefix
   return (
     <form action="mailto:manager@hystericalladies.net" method="post" encType="text/plain"
       className="w-full max-w-[606px] bg-[#080808] rounded-[16px] px-[30px] pt-[30px] pb-[30px] text-left">
-      <label className={label} htmlFor={`${idPrefix}-name`}>Votre Nom</label>
-      <input id={`${idPrefix}-name`} name="nom" type="text" placeholder="Nom" className={field} />
+      <label className={label} htmlFor={`${idPrefix}-name`}>Enter your full name here</label>
+      <input id={`${idPrefix}-name`} name="name" type="text" placeholder="Your name" className={field} />
 
-      <label className={`${label} mt-[22px]`} htmlFor={`${idPrefix}-email`}>Votre mail*</label>
-      <input id={`${idPrefix}-email`} name="mail" type="email" required placeholder="example@email.com" className={field} />
+      <label className={`${label} mt-[22px]`} htmlFor={`${idPrefix}-email`}>Enter your email address*</label>
+      <input id={`${idPrefix}-email`} name="email" type="email" required placeholder="example@email.com" className={field} />
 
-      <label className={`${label} mt-[22px]`} htmlFor={`${idPrefix}-message`}>Votre message ici*</label>
-      <textarea id={`${idPrefix}-message`} name="message" required placeholder="Votre message..."
+      <label className={`${label} mt-[22px]`} htmlFor={`${idPrefix}-message`}>Type your message here*</label>
+      <textarea id={`${idPrefix}-message`} name="message" required placeholder="Your message..."
         className={`${field} h-[94px] py-3 resize-y`} />
 
       <div className="mt-[24px] flex justify-center">
         <button type="submit"
           className="w-[266px] h-[52px] rounded-full bg-accent text-white text-[16px] hover:brightness-110 transition">
-          Envoyer votre message
+          Submit your message
         </button>
       </div>
     </form>

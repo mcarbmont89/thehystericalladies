@@ -3,12 +3,12 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import NavBar from '@/components/NavBar'
 import Footer from '@/components/Footer'
-import fr from '@/data/fr'
+import en from '@/data/en'
 import OriginalContactForm from '@/components/OriginalContactForm'
 
 export const metadata: Metadata = {
-  title: fr.meta.title,
-  description: fr.meta.description,
+  title: en.meta.title,
+  description: en.meta.description,
 }
 
 /*
@@ -40,18 +40,18 @@ function SectionTitle({ children, className = '' }: { children: React.ReactNode;
 }
 
 const QUOTES: { text: string; red: boolean }[] = [
-  { text: 'Si les Andrew Sisters chantaient sur les verrues génitales et la masturbation', red: true },
-  { text: 'Un trio sexy dévoile les secrets cachés et inavoués de la féminité', red: false },
-  { text: 'Un mélange de récits authentiques, de faits historiques, enveloppés dans des harmonies somptueuses', red: true },
-  { text: 'Vous allez certainement apprendre une ou deux choses', red: false },
+  { text: 'If the Andrew Sisters sang about genital warts and masturbation', red: true },
+  { text: 'A Strikingly sexy trio reveal the hidden, unspoken secrets of femininity', red: false },
+  { text: 'Distilling true stories, historical facts, wrapped up in lush harmonies', red: true },
+  { text: "You're sure to learn a thing or two", red: false },
 ]
 
 export default function HomePage() {
-  const c = fr
+  const c = en
 
   return (
     <>
-      <NavBar links={c.nav} currentLang="fr" currentPath="/" />
+      <NavBar links={c.nav} currentLang="en" currentPath="/" />
 
       <main id="main">
 
@@ -75,7 +75,7 @@ export default function HomePage() {
         {/* 2 — Aperçu: title, YouTube "Sneaky Peak", Plus button */}
         <section aria-labelledby="apercu-title" className="bg-[#080808] md:h-[1087px]">
           <div className="mx-auto max-w-[1224px] px-4 md:px-0 pt-12 pb-14 md:pt-[72px] md:pb-0 flex flex-col items-center">
-            <SectionTitle className="text-center"><span id="apercu-title">Aperçu</span></SectionTitle>
+            <SectionTitle className="text-center"><span id="apercu-title">A Sneak Peek</span></SectionTitle>
             <div className="mt-8 md:mt-[82px] w-full max-w-[1208px] aspect-video md:aspect-auto md:h-[730px]">
               <iframe
                 src="https://www.youtube.com/embed/olEmAx2ZdM8"
@@ -87,13 +87,13 @@ export default function HomePage() {
               />
             </div>
             <div className="mt-10 md:mt-[50px]">
-              <PillButton href="/apercu">Plus</PillButton>
+              <PillButton href="/apercu">See more</PillButton>
             </div>
           </div>
         </section>
 
         {/* 3 — Quotes: pin-up with mirror on the left, reviews column on the right */}
-        <section aria-label="Ce qu'on dit du spectacle" className="relative overflow-hidden bg-black md:h-[1215px]">
+        <section aria-label="What they say about the show" className="relative overflow-hidden bg-black md:h-[1080px]">
           <picture>
             <source media="(max-width: 767px)" srcSet={`${IMG}mobile2-A1aJ8kQjE9tV35yD.png`} />
             <img src={`${IMG}vintage1-YX4bo89J9RcnnKDK.png`} alt=""
@@ -102,7 +102,7 @@ export default function HomePage() {
           <div className="relative mx-auto h-full max-w-[1224px]">
             <div className="px-5 py-12 md:p-0 md:absolute md:left-[44.8%] md:right-0 md:top-[80px] text-center">
               <p className="text-[36px] md:text-[64px] leading-[1.3] font-semibold text-white">&quot;It&apos;s a bold original&quot;</p>
-              <p className="mt-5 md:mt-[39px] text-[34px] md:text-[48px] leading-[1.3] text-accent tracking-[0.05em]" aria-label="5 étoiles">★★★★★</p>
+              <p className="mt-5 md:mt-[39px] text-[34px] md:text-[48px] leading-[1.3] text-accent tracking-[0.05em]" aria-label="5 stars">★★★★★</p>
               <ul className="mt-8 md:mt-[63px] flex flex-col gap-8 md:gap-[60px] md:px-[35px]">
                 {QUOTES.map(q => (
                   <li key={q.text}
@@ -111,10 +111,10 @@ export default function HomePage() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-10 md:hidden"><PillButton href="/a-venir">Dates</PillButton></div>
+              <div className="mt-10 md:hidden"><PillButton href="/a-venir">Tour Dates</PillButton></div>
             </div>
-            <div className="hidden md:block absolute top-[1056px] left-[44.8%] right-0 text-center">
-              <PillButton href="/a-venir">Dates</PillButton>
+            <div className="hidden md:block absolute top-[921px] left-[44.8%] right-0 text-center">
+              <PillButton href="/a-venir">Tour Dates</PillButton>
             </div>
           </div>
         </section>
@@ -146,13 +146,12 @@ export default function HomePage() {
           </picture>
           <div className="relative mx-auto h-full max-w-[1224px] px-4 xl:px-0 py-10 md:p-0 flex flex-col items-center">
             <SectionTitle className="md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[97px]">
-              <span id="contribuer-title">Contribuer</span>
+              <span id="contribuer-title">Support</span>
             </SectionTitle>
-            <p className="mt-6 md:mt-0 md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[209px] text-[16px] text-white">Faire un don.</p>
             <iframe
               id="haWidget"
               src="https://www.helloasso.com/associations/au-haz-art/formulaires/3/widget"
-              title="Faire un don — Au Haz'Art (HelloAsso)"
+              title="Donate — Au Haz'Art (HelloAsso)"
               className="mt-4 md:mt-0 md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[233px] w-full max-w-[400px] h-[774px] border-0 bg-white"
               loading="lazy"
             />
@@ -161,13 +160,13 @@ export default function HomePage() {
 
         {/* 6 — Contact: stage photo background + dark form card */}
         <section aria-labelledby="contact-title"
-          className="relative overflow-hidden bg-[#1D1E20] bg-cover bg-center md:bg-fixed md:h-[741px]"
+          className="relative overflow-hidden bg-[#1D1E20] bg-cover bg-center md:bg-fixed md:h-[765px]"
           style={{ backgroundImage: `url(${IMG}contact-Yyv76eGb06SwQ1PL.png)` }}>
           {/* Original: fixed background with a #1D1E20 layer at 45% */}
           <div aria-hidden="true" className="absolute inset-0 bg-[#1D1E20] opacity-[0.45]" />
           <div className="relative mx-auto max-w-[1224px] px-4 xl:px-0 pt-12 pb-12 md:pt-[80px] md:pb-0 flex flex-col items-center text-center">
-            <SectionTitle><span id="contact-title">Contact</span></SectionTitle>
-            <p className="mt-3 md:mt-[18px] text-[16px] leading-[24px] text-white">Questions par rapport à nos tournées.</p>
+            <SectionTitle><span id="contact-title">Contact Us</span></SectionTitle>
+            <p className="mt-3 md:mt-[18px] max-w-[400px] text-[16px] leading-[24px] text-white">For inquiries about booking or general information, please reach out.</p>
             <div className="mt-6 md:mt-[33px] w-full flex justify-center"><OriginalContactForm idPrefix="home" /></div>
           </div>
         </section>

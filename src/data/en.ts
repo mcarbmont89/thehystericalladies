@@ -3,16 +3,16 @@ import type { SiteContent } from './types'
 const en: SiteContent = {
   lang: 'en',
   nav: [
-    { label: 'Home',      href: '/en' },
-    { label: 'About',     href: '/en/about' },
-    { label: 'Upcoming',  href: '/en/upcoming' },
-    { label: 'Overview',  href: '/en/overview' },
-    { label: 'News',      href: '/en/news' },
-    { label: 'Contact',   href: '/en/contact' },
+    { label: 'Home',       href: '/' },
+    { label: 'About',      href: '/a-propos' },
+    { label: 'Upcoming',   href: '/a-venir' },
+    { label: 'Sneak peek', href: '/apercu' },
+    { label: 'News',       href: '/actualites' },
+    { label: 'Contact',    href: '/contact' },
   ],
   meta: {
-    title: 'The Hysterical Ladies — The Catalogue of Sexual Anxieties',
-    description: 'A musical cabaret exploring femininity, sexuality and intimacy through song and storytelling. By Charlotte Szabo, Marion Poli and Aniqa Charania.',
+    title: "The Hysterical Ladies: Musical Cabaret Exploring Women's Sexual Anxieties | The Hysterical Ladies",
+    description: 'A Musical Cabaret exploring the sexual awakenings & escapades of Three "Hysterical" Ladies!',
   },
   home: {
     heroAlt: 'The Catalogue of Sexual Anxieties — show illustration',
@@ -193,7 +193,7 @@ const en: SiteContent = {
   footer: {
     company:   'Au Haz Art',
     devCredit: 'Built and Designed with love by QuaiLabs',
-    copyright: '© 2025. Au-Haz-Art All rights reserved.',
+    copyright: '© 2024. Au-Haz-Art All rights reserved.',
   },
 }
 

@@ -2,7 +2,7 @@
 import { useEffect } from 'react'
 
 /*
- * The site is written in French only. Visitors whose browser language is not French
+ * The site is written in English (the original's English copy). Visitors whose browser language is not English
  * get the page translated automatically to that language with the Google Translate
  * website widget (no language menu). The `googtrans` cookie tells the widget which
  * pair to apply; the widget's own banner and tooltips are hidden in globals.css.
@@ -16,18 +16,18 @@ declare global {
 
 export default function AutoTranslate() {
   useEffect(() => {
-    const lang = (navigator.languages?.[0] || navigator.language || 'fr').toLowerCase()
-    if (lang.startsWith('fr')) return
+    const lang = (navigator.languages?.[0] || navigator.language || 'en').toLowerCase()
+    if (lang.startsWith('en')) return
 
     // Google uses zh-CN / zh-TW; everything else by base code.
     const target = lang.startsWith('zh') ? (lang.includes('tw') || lang.includes('hant') ? 'zh-TW' : 'zh-CN') : lang.split('-')[0]
-    const value = `/fr/${target}`
+    const value = `/en/${target}`
     document.cookie = `googtrans=${value}; path=/`
     document.cookie = `googtrans=${value}; path=/; domain=${location.hostname}`
 
     window.googleTranslateInit = () => {
       if (window.google?.translate) {
-        new window.google.translate.TranslateElement({ pageLanguage: 'fr', autoDisplay: false }, 'google_translate_element')
+        new window.google.translate.TranslateElement({ pageLanguage: 'en', autoDisplay: false }, 'google_translate_element')
       }
     }
     const s = document.createElement('script')

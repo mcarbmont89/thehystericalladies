@@ -109,18 +109,14 @@ export function Embed({ x, y, w, h, src, title }: { x: number; y: number; w: num
 }
 
 /**
- * Paragraphs of one original text box, each at its measured offset (px) from the box top.
- * Keeps long review columns aligned with the logos beside them on md+; stacks normally below md.
+ * Paragraphs of one original text box, separated by the original's blank-line spacing.
+ * Flows naturally, so a different text length never makes paragraphs overlap.
  */
-export function Stack({ items, className = '' }: { items: [y: number, node: ReactNode][]; className?: string }) {
+export function Stack({ items, gap = 31, className = '' }: { items: ReactNode[]; gap?: number; className?: string }) {
+  const style: Vars = { '--g': `${gap}px` }
   return (
-    <div className={`flex flex-col gap-5 md:block md:relative ${className}`}>
-      {items.map(([y, node], i) => {
-        const style: Vars = { '--y': `${y}px` }
-        return (
-          <div key={i} className="md:absolute md:left-0 md:right-0 md:top-[var(--y)]" style={style}>{node}</div>
-        )
-      })}
+    <div className={`flex flex-col gap-5 md:gap-[var(--g)] ${className}`} style={style}>
+      {items.map((node, i) => <div key={i}>{node}</div>)}
     </div>
   )
 }

@@ -13,14 +13,14 @@ import AutoTranslate from '@/components/AutoTranslate'
 
 export const metadata: Metadata = {
   title: 'The Hysterical Ladies',
-  description: 'Un spectacle de cabaret musical — Le Catalogue des Angoisses Sexuelles',
+  description: 'A Musical Cabaret exploring the sexual awakenings & escapades of Three "Hysterical" Ladies!',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" style={{ ['--font-montserrat' as string]: "'Montserrat'" }}>
+    <html lang="en" style={{ ['--font-montserrat' as string]: "'Montserrat'" }}>
       <body>
-        <a href="#main" className="skip-link">Aller au contenu</a>
+        <a href="#main" className="skip-link">Skip to content</a>
         {children}
         <AutoTranslate />
       </body>

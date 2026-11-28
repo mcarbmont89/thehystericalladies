@@ -2,11 +2,11 @@ import type { Metadata } from 'next'
 import NavBar from '@/components/NavBar'
 import Footer from '@/components/Footer'
 import { Section, Pos, Center, PageTitle, Photo, Embed } from '@/components/Measured'
-import fr from '@/data/fr'
+import en from '@/data/en'
 
 export const metadata: Metadata = {
   title: 'The Hysterical Ladies Musical Cabaret Sneak Peek Page | The Hysterical Ladies',
-  description: fr.meta.description,
+  description: en.meta.description,
 }
 
 const IMG = '/images/'
@@ -28,14 +28,14 @@ const square = (files: string[], y1: number, y2: number) =>
 export default function OverviewPage() {
   return (
     <>
-      <NavBar links={fr.nav} currentLang="fr" currentPath="/apercu" />
+      <NavBar links={en.nav} currentLang="en" currentPath="/apercu" />
       <main id="main">
 
-        <Section h={1825} first className="bg-accent" label="Gallerie">
-          <Center y={129}><PageTitle>Gallerie</PageTitle></Center>
+        <Section h={1825} first className="bg-accent" label="The Gallery">
+          <Center y={129}><PageTitle>The Gallery</PageTitle></Center>
           <Center y={207}>
             <p className="mx-auto max-w-[400px] text-[16px] leading-[1.5] text-white">
-              Jetez un coup d&apos;œil à la galerie pour suivre nos escapades actuelles.
+              Peek into the Gallery to follow our current escapades.
             </p>
           </Center>
           <Embed x={211} y={287} w={822} h={490} src="https://www.youtube.com/embed/cOFvMe6AwqA" title="The Catalogue Of Sexual Anxieties - Preparation For Sex" />
@@ -46,17 +46,17 @@ export default function OverviewPage() {
         <Section h={2187} className="bg-[#080808]" label="Théâtre Essaïon et White Bear">
           <GalleryTitle x={5} y={80} w={700}><span className="font-black">Théâtre Essaïon</span>, Paris- Octobre 2024</GalleryTitle>
           <div className="grid grid-cols-2 gap-0 md:contents">
-            <Photo x={5} y={200} w={612} h={459} src={`${IMG}p1114731-Su141C5LRfqwPygq.JPG`} alt="Théâtre Essaïon, Paris — octobre 2024" />
-            <Photo x={617} y={200} w={612} h={459} src={`${IMG}p1114743-zMuvnE4KJZZVtQ0r.JPG`} alt="Théâtre Essaïon, Paris — octobre 2024" />
-            <Photo x={5} y={659} w={612} h={459} src={P1114710} alt="Théâtre Essaïon, Paris — octobre 2024" />
-            <Photo x={617} y={659} w={612} h={459} src={`${IMG}p1114776-p5dj6lKobz7lzWrj.JPG`} alt="Théâtre Essaïon, Paris — octobre 2024" />
+            <Photo x={5} y={200} w={612} h={459} src={`${IMG}p1114731-Su141C5LRfqwPygq.JPG`} alt="Théâtre Essaïon, Paris — October 2024" />
+            <Photo x={617} y={200} w={612} h={459} src={`${IMG}p1114743-zMuvnE4KJZZVtQ0r.JPG`} alt="Théâtre Essaïon, Paris — October 2024" />
+            <Photo x={5} y={659} w={612} h={459} src={P1114710} alt="Théâtre Essaïon, Paris — October 2024" />
+            <Photo x={617} y={659} w={612} h={459} src={`${IMG}p1114776-p5dj6lKobz7lzWrj.JPG`} alt="Théâtre Essaïon, Paris — October 2024" />
           </div>
 
           <GalleryTitle x={5} y={1200} w={800}><span className="font-black">Théâtre White Bear Londres - Septembre 2024</span></GalleryTitle>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-0 md:contents">
             {square(['img_9775-XfgbZaWru1Ay6fFF.jpg', 'img_9832-a8SDvA6ZTRm9zemN.jpg', 'img_9679-0ACv45cCj8iBF9RV.jpg',
                      'img_9692-GMiln8D0yexG5Ajy.jpg', 'img_9791-ASCX4zhnm8DIpCQJ.jpg', 'img_9786-wONr2QGzHYC3m7ke.jpg'], 1304, 1794)
-              .map(p => <Photo key={p.src} x={p.x} y={p.y} w={408} h={408} src={p.src} alt="White Bear Theatre, Londres — septembre 2024" />)}
+              .map(p => <Photo key={p.src} x={p.x} y={p.y} w={408} h={408} src={p.src} alt="White Bear Theatre, London — September 2024" />)}
           </div>
         </Section>
 
@@ -65,7 +65,7 @@ export default function OverviewPage() {
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-0 md:contents">
             {square(['img_1554-mk39oOJQvkcp13bW.JPG', 'img_1560-Yg29oeyJjRT5PN6L.JPG', 'img_1540-YX4bokxqBxTZr3Wz.JPG',
                      'img_1568-dWxbokOrPPh9b1gK.JPG', 'img_1557-d95g204bVoCENzwG.JPG', 'img_1550-ALpoNkPrw2syOlx4.JPG'], 266, 674)
-              .map(p => <Photo key={p.src} x={p.x} y={p.y} w={408} h={408} src={p.src} alt="Skirts of Fire Festival — mars 2024" />)}
+              .map(p => <Photo key={p.src} x={p.x} y={p.y} w={408} h={408} src={p.src} alt="Skirts of Fire Festival — March 2024" />)}
           </div>
 
           <GalleryTitle x={5} y={1080} w={600}>Edmonton - 2023</GalleryTitle>
@@ -84,7 +84,7 @@ export default function OverviewPage() {
         </Section>
 
       </main>
-      <Footer content={fr} />
+      <Footer content={en} />
     </>
   )
 }
