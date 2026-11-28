@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import NavBar from '@/components/NavBar'
 import Footer from '@/components/Footer'
-import { Section, Pos, Center, PageTitle, Photo, Embed } from '@/components/Measured'
+import { Section, Pos, Center, PageTitle, Photo, Embed, Stack } from '@/components/Measured'
 import fr from '@/data/fr'
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ function Credit({ href, children }: { href?: string; children: ReactNode }) {
   )
 }
 
-const block = 'text-[18px] md:text-[24px] leading-[1.3] text-white text-justify [&>p]:mb-[31px]'
+const block = 'text-[18px] md:text-[24px] leading-[1.3] text-white text-justify'
 const heading = 'text-[20px] md:text-[24px] leading-[1.3] font-black text-white'
 
 // Measured on hystericalladies.net/actualites (1234px layout).
@@ -54,13 +54,13 @@ export default function NewsPage() {
             <h2 className={heading}><Ext href="https://www.billetreduc.com/spectacle/the-catalogue-of-sexual-anxieties-355517">Paris Essaïon Théâtre 2024</Ext>:</h2>
           </Pos>
           <Pos x={108} y={120} w={562}>
-            <div className={block}>
-              <p>&quot;Une exploration audacieuse, spirituelle et décomplexée de la sexualité féminine. Impossible de ne pas rire aux éclats et de ne pas réfléchir profondément.&quot;</p>
-              <p>&quot;Les actrices abordent des sujets parfois difficiles avec une grande sensibilité et beaucoup d&apos;humour. J&apos;ai ri, j&apos;ai été émue et j&apos;ai réfléchi. Merci pour ce moment ! &quot;</p>
-              <p>&quot;Une expérience libératrice, empreinte d&apos;humour et d&apos;esprit, portée par un trio de femmes incroyablement talentueuses. À voir absolument ! &quot;</p>
-              <p>&quot;On ressent toutes les émotions. Les Hysterical Ladies réussissent à nous faire rire tout en nous amenant à réfléchir à des sujets rarement abordés. &quot;</p>
-              <Credit href="https://www.billetreduc.com/spectacle/the-catalogue-of-sexual-anxieties-355517">BilletRéduc, Paris</Credit>
-            </div>
+            <Stack className={block} items={[
+              [0,   <p>&quot;Une exploration audacieuse, spirituelle et décomplexée de la sexualité féminine. Impossible de ne pas rire aux éclats et de ne pas réfléchir profondément.&quot;</p>],
+              [156, <p>&quot;Les actrices abordent des sujets parfois difficiles avec une grande sensibilité et beaucoup d&apos;humour. J&apos;ai ri, j&apos;ai été émue et j&apos;ai réfléchi. Merci pour ce moment ! &quot;</p>],
+              [313, <p>&quot;Une expérience libératrice, empreinte d&apos;humour et d&apos;esprit, portée par un trio de femmes incroyablement talentueuses. À voir absolument ! &quot;</p>],
+              [470, <p>&quot;On ressent toutes les émotions. Les Hysterical Ladies réussissent à nous faire rire tout en nous amenant à réfléchir à des sujets rarement abordés. &quot;</p>],
+              [626, <Credit href="https://www.billetreduc.com/spectacle/the-catalogue-of-sexual-anxieties-355517">BilletRéduc, Paris</Credit>],
+            ]} />
           </Pos>
           <Photo x={735} y={169} w={480} h={416} src={`${IMG}bannerparis-Y4LJ770wMNuO78q6.png`} alt="The Catalogue of Sexual Anxieties — Théâtre Essaïon, Paris" />
 
@@ -68,32 +68,29 @@ export default function NewsPage() {
             <h2 className={heading}><Ext href="https://www.beyondthecurtain.co.uk/2024/09/the-catalogue-of-sexual-anxieties.html">London WBT Theatre 2024</Ext>:</h2>
           </Pos>
           <Pos x={635} y={1043} w={580}>
-            <div className={`${block} italic`}>
-              <p className="!mb-0">“Hilarant, introspectif et absolument rafraîchissant. Un vrai sujet de conversation !”</p>
-              <p className="font-black">— Audience Member, London</p>
-              <p className="!mb-0">&quot;Une expérience inoubliable qui aborde des sujets tabous avec humour et finesse. L&apos;alchimie entre les artistes est électrique.!&quot;</p>
-              <Credit href="https://www.beyondthecurtain.co.uk/2024/09/the-catalogue-of-sexual-anxieties.html">Beyond the curtain</Credit>
-            </div>
+            <Stack className={`${block} italic`} items={[
+              [0,   <p>“Hilarant, introspectif et absolument rafraîchissant. Un vrai sujet de conversation !”</p>],
+              [62,  <p className="font-black">— Audience Member, London</p>],
+              [125, <p>&quot;Une expérience inoubliable qui aborde des sujets tabous avec humour et finesse. L&apos;alchimie entre les artistes est électrique.!&quot;</p>],
+              [250, <Credit href="https://www.beyondthecurtain.co.uk/2024/09/the-catalogue-of-sexual-anxieties.html">Beyond the curtain</Credit>],
+            ]} />
           </Pos>
           <Photo x={108} y={991} w={480} h={411} src={`${IMG}banner1-A3QJb5jJoNcRLpRJ.png`} alt="The Catalogue of Sexual Anxieties — White Bear Theatre, London" />
 
           <Pos x={623} y={1481} w={562}>
-            <div className={block}>
-              <p className="!mb-0">“Rien n’est tabou, et la mise en scène d’Inès Amoura trouve le juste équilibre entre sincérité et folie. C’est personnel, c’est vulnérable, et c’est foutrement drôle !”</p>
-              <Credit href="https://oughttobeclowns.com/2024/09/review-the-catalogue-of-sexual-anxieties-white-bear-theatre.html/">There Ought To Be Clowns</Credit>
-
-              <p className="!mb-0 italic">&apos;Hilarantes et stimulantes, les Hysterical Ladies sont comme Loose Women sous stéroïdes.&apos;&apos; <span className="not-italic">★★★★</span></p>
-              <p className="!mb-0">“Le trio aborde sans filtre des sujets qu’on n’ose même pas penser tout haut — et avec un culot rafraîchissant ! Un cabaret / comédie musicale / stand-up étonnamment profond… et même un peu émouvant.”</p>
-              <Credit href="https://www.londonpubtheatres.com/review-the-catalogue-of-sexual-anxieties-at-white-bear-theatre-27-28-september-2024">London  Pub Theatre Magazine</Credit>
-
-              <p className="!mb-0 italic">&apos;Un spectacle de cabaret musical riche et perspicace, qui explore une impressionnante variété de sujets.&apos; <span className="not-italic">★★★★</span></p>
-              <p className="!mb-0">“Une création aussi imprévisible qu’un orgasme surprise ! Le tout forme un spectacle fascinant par son audace et son inventivité — surtout sur des sujets qui mettent certains mal à l’aise… mais ici, tout est traité avec tact, humour et intelligence.&quot;</p>
-              <Credit href="https://everything-theatre.co.uk/2024/09/review-the-catalogue-of-sexual-insecurities-white-bear-theatre/">Everything Theatre</Credit>
-
-              <p className="!mb-0 italic">&apos;Parlons de sexe&apos; <span className="not-italic">★★★</span></p>
-              <p className="!mb-0">“C’est une escapade divertissante à travers une sélection divertissante d&apos;angoisses liées à la sexualité. Ces femmes nous guident avec charme et humour dans le monde labyrinthique du sexe et ses défis. Nous découvrons les histoires personnelles de chacune d&apos;elles et leur relation avec le sexe, les hommes et tout ce qui s&apos;y rapporte.”</p>
-              <Credit>The PEG Reviews</Credit>
-            </div>
+            <Stack className={block} items={[
+              [0,    <p>“Rien n’est tabou, et la mise en scène d’Inès Amoura trouve le juste équilibre entre sincérité et folie. C’est personnel, c’est vulnérable, et c’est foutrement drôle !”</p>],
+              [125,  <Credit href="https://oughttobeclowns.com/2024/09/review-the-catalogue-of-sexual-anxieties-white-bear-theatre.html/">There Ought To Be Clowns</Credit>],
+              [250,  <p className="italic">&apos;Hilarantes et stimulantes, les Hysterical Ladies sont comme Loose Women sous stéroïdes.&apos;&apos; <span className="not-italic">★★★★</span></p>],
+              [382,  <p>“Le trio aborde sans filtre des sujets qu’on n’ose même pas penser tout haut — et avec un culot rafraîchissant ! Un cabaret / comédie musicale / stand-up étonnamment profond… et même un peu émouvant.”</p>],
+              [538,  <Credit href="https://www.londonpubtheatres.com/review-the-catalogue-of-sexual-anxieties-at-white-bear-theatre-27-28-september-2024">London  Pub Theatre Magazine</Credit>],
+              [663,  <p className="italic">&apos;Un spectacle de cabaret musical riche et perspicace, qui explore une impressionnante variété de sujets.&apos;<br /><span className="not-italic">★★★★</span></p>],
+              [821,  <p>“Une création aussi imprévisible qu’un orgasme surprise ! Le tout forme un spectacle fascinant par son audace et son inventivité — surtout sur des sujets qui mettent certains mal à l’aise… mais ici, tout est traité avec tact, humour et intelligence.&quot;</p>],
+              [1008, <Credit href="https://everything-theatre.co.uk/2024/09/review-the-catalogue-of-sexual-insecurities-white-bear-theatre/">Everything Theatre</Credit>],
+              [1103, <p className="italic">&apos;Parlons de sexe&apos;<br /><span className="not-italic">★★★</span></p>],
+              [1196, <p>“C’est une escapade divertissante à travers une sélection divertissante d&apos;angoisses liées à la sexualité. Ces femmes nous guident avec charme et humour dans le monde labyrinthique du sexe et ses défis. Nous découvrons les histoires personnelles de chacune d&apos;elles et leur relation avec le sexe, les hommes et tout ce qui s&apos;y rapporte.”</p>],
+              [1446, <Credit>The PEG Reviews</Credit>],
+            ]} />
           </Pos>
           <Photo x={245} y={1596} w={288} h={145} src={`${IMG}otbc-kgHdzcUHUaBEzo2P.jpeg`} alt="There Ought To Be Clowns" className="hidden md:block" />
           <Photo x={240} y={1898} w={297} h={163} src={`${IMG}lptm-DVHy0MPphTTP3h2R.jpeg`} alt="London Pub Theatre Magazine" className="hidden md:block" />
@@ -107,11 +104,11 @@ export default function NewsPage() {
             <h2 className={heading}><Ext href="https://infoedmonton.com/article/fringe-show-recommendations-2023-ongoing/">Recommendations de Spectacles 2023:</Ext></h2>
           </Pos>
           <Pos x={108} y={239} w={562}>
-            <div className="text-[16px] leading-[1.4] text-white text-justify [&>p]:mb-[22px]">
-              <p>Ce spectacle audacieux explore les vies intimes de trois femmes venant de différents pays, révélant un fil conducteur d&apos;expériences et de défis partagés.</p>
-              <p><em>The Hysterical Ladies</em> mettent en lumière leurs histoires personnelles, secrets cachés, et faits historiques sur la sexualité. Elles illustrent les luttes et absurdités intemporelles que les femmes affrontent à travers les époques et les cultures, avec une combinaison d&apos;esprit et de sensibilité pour souligner l&apos;universalité de ces expériences.</p>
-              <p>Elles exploitent leur talent vocal tout au long de la performance grâce à des chansons originales. Elles n’hésitent pas à aborder des sujets tabous, mêlant divertissement et réflexion significative. Vous êtes certain d’apprendre une ou deux choses.</p>
-            </div>
+            <Stack className="text-[16px] leading-[24px] text-white text-justify" items={[
+              [0,   <p>Ce spectacle audacieux explore les vies intimes de trois femmes venant de différents pays, révélant un fil conducteur d&apos;expériences et de défis partagés.</p>],
+              [104, <p><em>The Hysterical Ladies</em> mettent en lumière leurs histoires personnelles, secrets cachés, et faits historiques sur la sexualité. Elles illustrent les luttes et absurdités intemporelles que les femmes affrontent à travers les époques et les cultures, avec une combinaison d&apos;esprit et de sensibilité pour souligner l&apos;universalité de ces expériences.</p>],
+              [256, <p>Elles exploitent leur talent vocal tout au long de la performance grâce à des chansons originales. Elles n’hésitent pas à aborder des sujets tabous, mêlant divertissement et réflexion significative. Vous êtes certain d’apprendre une ou deux choses.</p>],
+            ]} />
           </Pos>
           <Pos x={108} y={569} w={400}>
             <p className="text-[20px] md:text-[24px] font-semibold italic text-white">

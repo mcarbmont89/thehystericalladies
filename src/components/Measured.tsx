@@ -108,6 +108,23 @@ export function Embed({ x, y, w, h, src, title }: { x: number; y: number; w: num
   )
 }
 
+/**
+ * Paragraphs of one original text box, each at its measured offset (px) from the box top.
+ * Keeps long review columns aligned with the logos beside them on md+; stacks normally below md.
+ */
+export function Stack({ items, className = '' }: { items: [y: number, node: ReactNode][]; className?: string }) {
+  return (
+    <div className={`flex flex-col gap-5 md:block md:relative ${className}`}>
+      {items.map(([y, node], i) => {
+        const style: Vars = { '--y': `${y}px` }
+        return (
+          <div key={i} className="md:absolute md:left-0 md:right-0 md:top-[var(--y)]" style={style}>{node}</div>
+        )
+      })}
+    </div>
+  )
+}
+
 export function PageTitle({ children, underline = false }: { children: ReactNode; underline?: boolean }) {
   return (
     <h1 className={`text-[34px] md:text-[48px] leading-[1.3] font-semibold text-white

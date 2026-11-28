@@ -2,7 +2,7 @@
 import type { Metadata } from 'next'
 import NavBar from '@/components/NavBar'
 import Footer from '@/components/Footer'
-import { Section, Pos, Center, PageTitle } from '@/components/Measured'
+import { Section, Pos, Center, PageTitle, Stack } from '@/components/Measured'
 import fr from '@/data/fr'
 
 export const metadata: Metadata = {
@@ -40,15 +40,15 @@ export default function AboutPage() {
         <Section h={1537} first fixedBg bg={`${IMG}imagen-de-whatsapp-2024-09-09-a-las-20.21.59_4749e7b8-AQEpOVDo1NUBxpZy.jpg`}
           overlay={['#1D1E20', 0.42]} className="bg-[#5b0a12]" label="Notre Histoire">
           <Center y={167}><PageTitle>Notre Histoire</PageTitle></Center>
-          <Pos x={281} y={314} w={699}>
-            <div className="text-center text-[16px] leading-[1.4] text-white [&>p]:mb-[22.4px]">
-              <p>Un après-midi pluvieux, trois amies se sont réfugiées dans un café et se sont installées pour discuter, débattre et critiquer leur vie amoureuse. Après plusieurs tours de &quot;Est-ce que c’est moi ?&quot;, &quot;Oh, toi aussi tu as ce poil rebelle là ?&quot;, &quot;Est-ce que ta grimace quand tu jouis est aussi bizarre que la mienne ?&quot;, il est vite devenu évident à quel point nos angoisses sexuelles se recoupaient, malgré nos différences, sexuelles, culturelles et religieuses. Nous nous sommes également demandé comment les femmes à travers l’histoire avaient affronté les mêmes questions, surtout à une époque où toute pensée exprimée pouvait suffire à qualifier une femme d’&quot;hystérique&quot;.</p>
-              <p>C’est ainsi qu’une idée de spectacle a commencé à germer. Notre ambition : <strong className="font-bold">normaliser l’anormal !</strong> En partageant nos propres angoisses sexuelles, nous espérions mettre en lumière des problèmes auxquels toutes les femmes font face. La vie est bien trop courte pour s’inquiéter de la taille de son vagin !</p>
-              <p>Nous avons eu l’honneur de collaborer avec le compositeur reconnu Patrice Peyrieras, qui a sublimé nos paroles grâce à son génie musical.</p>
-              <p><em>Le Catalogue des Angoisses Sexuelles</em> est une pièce unique de théâtre posée sur une partition originale inspirée du jazz des années 40. Notre utilisation de la musique swing traditionnelle fait écho à la féminité hégémonique, en jouant sur le contraste entre des harmonies impeccables et des blagues bien décalées.</p>
-              <p>Nous avons exploré le passé, le présent et le futur pour surmonter nos peurs sexuelles, et tout cela pour votre plaisir comique !</p>
-              <p>Alors accrochez-vous, et pourquoi pas... attachez-vous aussi, pour un périple endiablé !</p>
-            </div>
+          <Pos x={281} y={311} w={699}>
+            <Stack className="text-center text-[16px] leading-[24px] text-white" items={[
+              [0,   <p>Un après-midi pluvieux, trois amies se sont réfugiées dans un café et se sont installées pour discuter, débattre et critiquer leur vie amoureuse. Après plusieurs tours de &quot;Est-ce que c’est moi ?&quot;, &quot;Oh, toi aussi tu as ce poil rebelle là ?&quot;, &quot;Est-ce que ta grimace quand tu jouis est aussi bizarre que la mienne ?&quot;, il est vite devenu évident à quel point nos angoisses sexuelles se recoupaient, malgré nos différences, sexuelles, culturelles et religieuses. Nous nous sommes également demandé comment les femmes à travers l’histoire avaient affronté les mêmes questions, surtout à une époque où toute pensée exprimée pouvait suffire à qualifier une femme d’&quot;hystérique&quot;.</p>],
+              [224, <p>C’est ainsi qu’une idée de spectacle a commencé à germer. Notre ambition : <strong className="font-bold">normaliser l’anormal !</strong> En partageant nos propres angoisses sexuelles, nous espérions mettre en lumière des problèmes auxquels toutes les femmes font face. La vie est bien trop courte pour s’inquiéter de la taille de son vagin !</p>],
+              [352, <p>Nous avons eu l’honneur de collaborer avec le compositeur reconnu Patrice Peyrieras, qui a sublimé nos paroles grâce à son génie musical.</p>],
+              [432, <p><em>Le Catalogue des Angoisses Sexuelles</em> est une pièce unique de théâtre posée sur une partition originale inspirée du jazz des années 40. Notre utilisation de la musique swing traditionnelle fait écho à la féminité hégémonique, en jouant sur le contraste entre des harmonies impeccables et des blagues bien décalées.</p>],
+              [560, <p>Nous avons exploré le passé, le présent et le futur pour surmonter nos peurs sexuelles, et tout cela pour votre plaisir comique !</p>],
+              [640, <p>Alors accrochez-vous, et pourquoi pas... attachez-vous aussi, pour un périple endiablé !</p>],
+            ]} />
           </Pos>
         </Section>
 
