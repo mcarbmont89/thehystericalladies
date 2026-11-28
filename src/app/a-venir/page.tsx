@@ -17,7 +17,7 @@ export default function UpcomingPage() {
       <NavBar links={fr.nav} currentLang="fr" currentPath="/a-venir" />
       <main id="main">
         <Section h={2191} first className="bg-[#080808]" label="Upcoming Projects">
-          <Center y={153}><PageTitle>Upcoming Projects</PageTitle></Center>
+          <Center y={151}><PageTitle>Upcoming Projects</PageTitle></Center>
           <Center y={247}>
             <a href="https://www.instagram.com/thecatalogueofsexualanxieties/" target="_blank" rel="noopener noreferrer"
               className="text-[18px] font-semibold text-white underline underline-offset-4">

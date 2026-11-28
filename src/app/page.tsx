@@ -74,9 +74,9 @@ export default function HomePage() {
 
         {/* 2 — Aperçu: title, YouTube "Sneaky Peak", Plus button */}
         <section aria-labelledby="apercu-title" className="bg-[#080808] md:h-[1087px]">
-          <div className="mx-auto max-w-[1224px] px-4 xl:px-0 pt-12 pb-14 md:pt-[110px] md:pb-0 flex flex-col items-center">
+          <div className="mx-auto max-w-[1224px] px-4 md:px-0 pt-12 pb-14 md:pt-[72px] md:pb-0 flex flex-col items-center">
             <SectionTitle className="text-center"><span id="apercu-title">Aperçu</span></SectionTitle>
-            <div className="mt-8 md:mt-[44px] w-full max-w-[1208px] aspect-video md:aspect-auto md:h-[725px]">
+            <div className="mt-8 md:mt-[82px] w-full max-w-[1208px] aspect-video md:aspect-auto md:h-[730px]">
               <iframe
                 src="https://www.youtube.com/embed/olEmAx2ZdM8"
                 title="Sneaky Peak : The Catalogue of Sexual Anxieties"
@@ -86,7 +86,7 @@ export default function HomePage() {
                 loading="lazy"
               />
             </div>
-            <div className="mt-10 md:mt-[55px]">
+            <div className="mt-10 md:mt-[50px]">
               <PillButton href="/apercu">Plus</PillButton>
             </div>
           </div>
@@ -100,10 +100,10 @@ export default function HomePage() {
               className="block w-full h-auto md:absolute md:inset-0 md:h-full md:object-cover md:object-center" loading="lazy" />
           </picture>
           <div className="relative mx-auto h-full max-w-[1224px]">
-            <div className="px-5 py-12 md:p-0 md:absolute md:left-[44.8%] md:right-0 md:top-[97px] text-center">
-              <p className="text-[36px] md:text-[64px] leading-[1.25] font-semibold text-white">&quot;It&apos;s a bold original&quot;</p>
-              <p className="mt-5 md:mt-[40px] text-[34px] md:text-[48px] leading-none text-accent tracking-[0.05em]" aria-label="5 étoiles">★★★★★</p>
-              <ul className="mt-8 md:mt-[35px] flex flex-col gap-8 md:gap-[60px] md:px-[26px]">
+            <div className="px-5 py-12 md:p-0 md:absolute md:left-[44.8%] md:right-0 md:top-[80px] text-center">
+              <p className="text-[36px] md:text-[64px] leading-[1.3] font-semibold text-white">&quot;It&apos;s a bold original&quot;</p>
+              <p className="mt-5 md:mt-[39px] text-[34px] md:text-[48px] leading-[1.3] text-accent tracking-[0.05em]" aria-label="5 étoiles">★★★★★</p>
+              <ul className="mt-8 md:mt-[63px] flex flex-col gap-8 md:gap-[60px] md:px-[35px]">
                 {QUOTES.map(q => (
                   <li key={q.text}
                     className={`text-[22px] md:text-[32px] leading-[1.3] font-bold ${q.red ? 'text-accent' : 'text-white'}`}>
@@ -113,7 +113,7 @@ export default function HomePage() {
               </ul>
               <div className="mt-10 md:hidden"><PillButton href="/a-venir">Dates</PillButton></div>
             </div>
-            <div className="hidden md:block absolute top-[1066px] left-[44.8%] right-0 text-center">
+            <div className="hidden md:block absolute top-[1056px] left-[44.8%] right-0 text-center">
               <PillButton href="/a-venir">Dates</PillButton>
             </div>
           </div>
@@ -122,12 +122,12 @@ export default function HomePage() {
         {/* 4 — Upcoming: marquee + pin-up artwork; English copy as on the original */}
         <section aria-labelledby="upcoming-title" className="relative overflow-hidden bg-black md:h-[1178px]">
           <div className="relative z-10 mx-auto h-full max-w-[1224px] px-4 xl:px-0 pt-12 pb-8 md:p-0 text-center">
-            <SectionTitle className="md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[111px] whitespace-nowrap">
+            <SectionTitle className="md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[97px] whitespace-nowrap">
               <span id="upcoming-title">Upcoming</span>
             </SectionTitle>
-            <div className="mt-6 md:mt-0 md:absolute md:left-[32.9%] md:w-[37.7%] md:top-[216px]">
-              <p className="text-[20px] md:text-[24px] leading-[1.4] font-semibold text-white">Know more about our tour dates!</p>
-              <div className="mt-6 md:mt-[37px]"><PillButton href="/a-venir">Tour Dates</PillButton></div>
+            <div className="mt-6 md:mt-0 md:absolute md:left-[32.9%] md:w-[37.7%] md:top-[209px]">
+              <p className="text-[20px] md:text-[24px] leading-[1.3] font-semibold text-white">Know more about our tour dates!</p>
+              <div className="mt-6 md:mt-[40px]"><PillButton href="/a-venir">Tour Dates</PillButton></div>
             </div>
           </div>
           <picture>
@@ -145,15 +145,15 @@ export default function HomePage() {
               className="block w-full h-auto md:absolute md:inset-0 md:h-full md:object-cover md:object-center" loading="lazy" />
           </picture>
           <div className="relative mx-auto h-full max-w-[1224px] px-4 xl:px-0 py-10 md:p-0 flex flex-col items-center">
-            <SectionTitle className="md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[100px]">
+            <SectionTitle className="md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[97px]">
               <span id="contribuer-title">Contribuer</span>
             </SectionTitle>
-            <p className="mt-6 md:mt-0 md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[214px] text-[16px] text-white">Faire un don.</p>
+            <p className="mt-6 md:mt-0 md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[209px] text-[16px] text-white">Faire un don.</p>
             <iframe
               id="haWidget"
               src="https://www.helloasso.com/associations/au-haz-art/formulaires/3/widget"
               title="Faire un don — Au Haz'Art (HelloAsso)"
-              className="mt-4 md:mt-0 md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[233px] w-full max-w-[400px] h-[773px] border-0 bg-white"
+              className="mt-4 md:mt-0 md:absolute md:left-1/2 md:-translate-x-1/2 md:top-[233px] w-full max-w-[400px] h-[774px] border-0 bg-white"
               loading="lazy"
             />
           </div>
@@ -165,10 +165,10 @@ export default function HomePage() {
           style={{ backgroundImage: `url(${IMG}contact-Yyv76eGb06SwQ1PL.png)` }}>
           {/* Original: fixed background with a #1D1E20 layer at 45% */}
           <div aria-hidden="true" className="absolute inset-0 bg-[#1D1E20] opacity-[0.45]" />
-          <div className="relative mx-auto max-w-[1224px] px-4 xl:px-0 pt-12 pb-12 md:pt-[86px] md:pb-0 flex flex-col items-center text-center">
+          <div className="relative mx-auto max-w-[1224px] px-4 xl:px-0 pt-12 pb-12 md:pt-[80px] md:pb-0 flex flex-col items-center text-center">
             <SectionTitle><span id="contact-title">Contact</span></SectionTitle>
-            <p className="mt-3 md:mt-[8px] text-[16px] text-white">Questions par rapport à nos tournées.</p>
-            <div className="mt-6 md:mt-[46px] w-full flex justify-center"><OriginalContactForm idPrefix="home" /></div>
+            <p className="mt-3 md:mt-[18px] text-[16px] leading-[24px] text-white">Questions par rapport à nos tournées.</p>
+            <div className="mt-6 md:mt-[33px] w-full flex justify-center"><OriginalContactForm idPrefix="home" /></div>
           </div>
         </section>
 

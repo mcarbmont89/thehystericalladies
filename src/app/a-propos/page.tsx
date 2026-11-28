@@ -21,13 +21,13 @@ const TEAM: {
   { name: 'Charlotte Szabo',   role: 'Autrice et comédienne', src: 'image-3-dWxb7wr4eJH7PWBb.png',                         img: [108, 224, 200, 280], cap: [149, 457, 156] },
   { name: 'Marion Poli',       role: 'Autrice et comédienne', src: 'image-2-YX4bvzNgalSO6NpX.png',                         img: [474, 224, 200, 280], cap: [498, 457, 178] },
   { name: 'Aniqa Charania',    role: 'Autrice et comédienne', src: 'image-1-m6LJnr5R48uVNM1d.png',                         img: [823, 224, 200, 280], cap: [870, 457, 153] },
-  { name: 'Patrice Peyrieras', role: 'Compositeur Musical',   src: 'patrice-concert-venise_edited-AzG75DjyDXu7q4Xj.jpg',   img: [108, 784, 246, 343], cap: [161, 1010, 194] },
-  { name: 'Inès Amoura',       role: 'Méteure en scène',      src: 'ina-s-amoura-director-mp89Z6VxvwcRak68.JPG',          img: [464, 785, 221, 348], cap: [491, 1010, 194] },
-  { name: 'YeoHyeon Jung',     role: 'Stage Manager',         src: 'yeohyeon-jung---stage-manager-A1aJEQ7jR3H1OvO6.JPG',  img: [810, 786, 249, 347], cap: [865, 1010, 194] },
-  { name: 'Mallory Cheminet',  role: 'Chorègraphe',           src: 'mallory-cheminet---choregrapher-Yley86pyJ4CQrP4p.JPG', img: [108, 1288, 246, 453], cap: [161, 1594, 194] },
-  { name: 'Jessica Rock',      role: 'Pianiste',              src: 'jessica-rock---pianist-Yley869167cbRRrG.JPG',          img: [454, 1289, 213, 457], cap: [473, 1594, 194] },
-  { name: 'Anthony Nyro',      role: 'Assistant de Production', src: 'anthony-m5KbzJjZneIP5aX6.jpeg',                     img: [814, 1289, 243, 457], cap: [865, 1598, 194] },
-  { name: 'Clémentine Marcès', role: "Présidente de l'association  Au Haz Art", src: 'captura-desde-2024-11-19-01-34-05-m6LwEMVgWKhrQppn.png', img: [108, 1795, 246, 452], cap: [161, 2097, 194] },
+  { name: 'Patrice Peyrieras', role: 'Compositeur Musical',   src: 'patrice-concert-venise_edited-AzG75DjyDXu7q4Xj.jpg',   img: [108, 716, 246, 343], cap: [161, 1001, 194] },
+  { name: 'Inès Amoura',       role: 'Méteure en scène',      src: 'ina-s-amoura-director-mp89Z6VxvwcRak68.JPG',          img: [464, 716, 221, 348], cap: [491, 1001, 194] },
+  { name: 'YeoHyeon Jung',     role: 'Stage Manager',         src: 'yeohyeon-jung---stage-manager-A1aJEQ7jR3H1OvO6.JPG',  img: [810, 717, 249, 347], cap: [865, 1001, 194] },
+  { name: 'Mallory Cheminet',  role: 'Chorègraphe',           src: 'mallory-cheminet---choregrapher-Yley86pyJ4CQrP4p.JPG', img: [108, 1198, 246, 453], cap: [161, 1584, 194] },
+  { name: 'Jessica Rock',      role: 'Pianiste',              src: 'jessica-rock---pianist-Yley869167cbRRrG.JPG',          img: [454, 1198, 213, 457], cap: [473, 1584, 194] },
+  { name: 'Anthony Nyro',      role: 'Assistant de Production', src: 'anthony-m5KbzJjZneIP5aX6.jpeg',                     img: [814, 1198, 243, 457], cap: [865, 1584, 194] },
+  { name: 'Clémentine Marcès', role: "Présidente de l'association  Au Haz Art", src: 'captura-desde-2024-11-19-01-34-05-m6LwEMVgWKhrQppn.png', img: [108, 1704, 246, 452], cap: [161, 2097, 194] },
 ]
 
 export default function AboutPage() {
@@ -68,7 +68,7 @@ export default function AboutPage() {
           <div className="mx-auto max-w-[603px] px-5 md:px-0 py-6 md:pt-[24px] md:pb-0">
             <iframe src="https://open.spotify.com/embed/album/33krTtD7zSYzrBvEYBqIQe"
               title="The Catalogue of Sexual Anxieties — The Hysterical Ladies (Spotify)"
-              className="block w-full h-[357px] border-0 rounded-[12px]"
+              className="block w-full h-[362px] border-0 rounded-[12px]"
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" />
           </div>
         </section>

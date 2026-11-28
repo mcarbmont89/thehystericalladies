@@ -32,19 +32,19 @@ export default function OverviewPage() {
       <main id="main">
 
         <Section h={1825} first className="bg-accent" label="Gallerie">
-          <Center y={131}><PageTitle>Gallerie</PageTitle></Center>
+          <Center y={129}><PageTitle>Gallerie</PageTitle></Center>
           <Center y={207}>
             <p className="mx-auto max-w-[400px] text-[16px] leading-[1.5] text-white">
               Jetez un coup d&apos;œil à la galerie pour suivre nos escapades actuelles.
             </p>
           </Center>
-          <Embed x={211} y={287} w={822} h={485} src="https://www.youtube.com/embed/cOFvMe6AwqA" title="The Catalogue Of Sexual Anxieties - Preparation For Sex" />
-          <Embed x={211} y={793} w={822} h={485} src="https://www.youtube.com/embed/TPJbJD22Rl4" title="Teaser Paris - The catalogue of sexual anxieties" />
-          <Embed x={211} y={1315} w={822} h={485} src="https://www.youtube.com/embed/GJFuTStdB4s" title="Catalogue short teaser" />
+          <Embed x={211} y={287} w={822} h={490} src="https://www.youtube.com/embed/cOFvMe6AwqA" title="The Catalogue Of Sexual Anxieties - Preparation For Sex" />
+          <Embed x={211} y={793} w={822} h={490} src="https://www.youtube.com/embed/TPJbJD22Rl4" title="Teaser Paris - The catalogue of sexual anxieties" />
+          <Embed x={211} y={1315} w={822} h={488} src="https://www.youtube.com/embed/GJFuTStdB4s" title="Catalogue short teaser" />
         </Section>
 
         <Section h={2187} className="bg-[#080808]" label="Théâtre Essaïon et White Bear">
-          <GalleryTitle x={5} y={81} w={700}><span className="font-black">Théâtre Essaïon</span>, Paris- Octobre 2024</GalleryTitle>
+          <GalleryTitle x={5} y={80} w={700}><span className="font-black">Théâtre Essaïon</span>, Paris- Octobre 2024</GalleryTitle>
           <div className="grid grid-cols-2 gap-0 md:contents">
             <Photo x={5} y={200} w={612} h={459} src={`${IMG}p1114731-Su141C5LRfqwPygq.JPG`} alt="Théâtre Essaïon, Paris — octobre 2024" />
             <Photo x={617} y={200} w={612} h={459} src={`${IMG}p1114743-zMuvnE4KJZZVtQ0r.JPG`} alt="Théâtre Essaïon, Paris — octobre 2024" />
@@ -52,7 +52,7 @@ export default function OverviewPage() {
             <Photo x={617} y={659} w={612} h={459} src={`${IMG}p1114776-p5dj6lKobz7lzWrj.JPG`} alt="Théâtre Essaïon, Paris — octobre 2024" />
           </div>
 
-          <GalleryTitle x={5} y={1201} w={800}><span className="font-black">Théâtre White Bear Londres - Septembre 2024</span></GalleryTitle>
+          <GalleryTitle x={5} y={1200} w={800}><span className="font-black">Théâtre White Bear Londres - Septembre 2024</span></GalleryTitle>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-0 md:contents">
             {square(['img_9775-XfgbZaWru1Ay6fFF.jpg', 'img_9832-a8SDvA6ZTRm9zemN.jpg', 'img_9679-0ACv45cCj8iBF9RV.jpg',
                      'img_9692-GMiln8D0yexG5Ajy.jpg', 'img_9791-ASCX4zhnm8DIpCQJ.jpg', 'img_9786-wONr2QGzHYC3m7ke.jpg'], 1304, 1794)
@@ -61,25 +61,25 @@ export default function OverviewPage() {
         </Section>
 
         <Section h={2037} className="bg-[#080808]" label="Skirts of Fire, Edmonton, Paris">
-          <GalleryTitle x={11} y={71} w={700}>Skirts of Fire Festival - March 2024</GalleryTitle>
+          <GalleryTitle x={11} y={62} w={700}>Skirts of Fire Festival - March 2024</GalleryTitle>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-0 md:contents">
             {square(['img_1554-mk39oOJQvkcp13bW.JPG', 'img_1560-Yg29oeyJjRT5PN6L.JPG', 'img_1540-YX4bokxqBxTZr3Wz.JPG',
                      'img_1568-dWxbokOrPPh9b1gK.JPG', 'img_1557-d95g204bVoCENzwG.JPG', 'img_1550-ALpoNkPrw2syOlx4.JPG'], 266, 674)
               .map(p => <Photo key={p.src} x={p.x} y={p.y} w={408} h={408} src={p.src} alt="Skirts of Fire Festival — mars 2024" />)}
           </div>
 
-          <GalleryTitle x={5} y={1089} w={600}>Edmonton - 2023</GalleryTitle>
+          <GalleryTitle x={5} y={1080} w={600}>Edmonton - 2023</GalleryTitle>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-0 md:contents">
-            <Photo x={5} y={1219} w={402} h={237} src={`${IMG}august-9-2023-photo-3-YBg4OkpBxzI0Jokl.jpg`} alt="Edmonton Fringe 2023" />
-            <Photo x={407} y={1215} w={402} h={214} src={`${IMG}august-9-2023-photo-1-YbN9k2axXXcq0qrB.jpg`} alt="Edmonton Fringe 2023" />
-            <Photo x={809} y={1219} w={402} h={235} src={`${IMG}august-9-2023-photo-2-m2WQJw4gZ2Tb6nGq.jpg`} alt="Edmonton Fringe 2023" />
+            <Photo x={5} y={1172} w={402} h={237} src={`${IMG}august-9-2023-photo-3-YBg4OkpBxzI0Jokl.jpg`} alt="Edmonton Fringe 2023" />
+            <Photo x={407} y={1168} w={402} h={214} src={`${IMG}august-9-2023-photo-1-YbN9k2axXXcq0qrB.jpg`} alt="Edmonton Fringe 2023" />
+            <Photo x={809} y={1172} w={402} h={235} src={`${IMG}august-9-2023-photo-2-m2WQJw4gZ2Tb6nGq.jpg`} alt="Edmonton Fringe 2023" />
           </div>
 
-          <GalleryTitle x={5} y={1527} w={600}>Paris - 2022</GalleryTitle>
+          <GalleryTitle x={5} y={1518} w={600}>Paris - 2022</GalleryTitle>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-0 md:contents">
-            <Photo x={5} y={1678} w={408} h={272} src={`${IMG}photo-2022-09-11-22-30-03-AE04w9o53JhVbObw.jpg`} alt="Paris 2022" />
-            <Photo x={413} y={1678} w={408} h={272} src={`${IMG}photo-2022-09-11-22-30-03-no-AQEpazyQ3wipz24Z.jpg`} alt="Paris 2022" />
-            <Photo x={821} y={1678} w={408} h={272} src={`${IMG}photo-2022-09-11-22-30-03-t-Yan9wGyO9LIQ95zv.jpg`} alt="Paris 2022" />
+            <Photo x={5} y={1624} w={408} h={272} src={`${IMG}photo-2022-09-11-22-30-03-AE04w9o53JhVbObw.jpg`} alt="Paris 2022" />
+            <Photo x={413} y={1624} w={408} h={272} src={`${IMG}photo-2022-09-11-22-30-03-no-AQEpazyQ3wipz24Z.jpg`} alt="Paris 2022" />
+            <Photo x={821} y={1624} w={408} h={272} src={`${IMG}photo-2022-09-11-22-30-03-t-Yan9wGyO9LIQ95zv.jpg`} alt="Paris 2022" />
           </div>
         </Section>
 

@@ -100,17 +100,17 @@ export default function NewsPage() {
 
         {/* Edmonton 2023 */}
         <Section h={1813} className="bg-[#080808]" label="Edmonton 2023">
-          <Pos x={108} y={95} w={551}>
+          <Pos x={108} y={89} w={551}>
             <h2 className={heading}><Ext href="https://infoedmonton.com/article/fringe-show-recommendations-2023-ongoing/">Recommendations de Spectacles 2023:</Ext></h2>
           </Pos>
-          <Pos x={108} y={239} w={562}>
+          <Pos x={108} y={168} w={562}>
             <Stack className="text-[16px] leading-[24px] text-white text-justify" items={[
               [0,   <p>Ce spectacle audacieux explore les vies intimes de trois femmes venant de différents pays, révélant un fil conducteur d&apos;expériences et de défis partagés.</p>],
               [104, <p><em>The Hysterical Ladies</em> mettent en lumière leurs histoires personnelles, secrets cachés, et faits historiques sur la sexualité. Elles illustrent les luttes et absurdités intemporelles que les femmes affrontent à travers les époques et les cultures, avec une combinaison d&apos;esprit et de sensibilité pour souligner l&apos;universalité de ces expériences.</p>],
               [256, <p>Elles exploitent leur talent vocal tout au long de la performance grâce à des chansons originales. Elles n’hésitent pas à aborder des sujets tabous, mêlant divertissement et réflexion significative. Vous êtes certain d’apprendre une ou deux choses.</p>],
             ]} />
           </Pos>
-          <Pos x={108} y={569} w={400}>
+          <Pos x={108} y={563} w={400}>
             <p className="text-[20px] md:text-[24px] font-semibold italic text-white">
               <Ext href="https://infoedmonton.com/article/fringe-show-recommendations-2023-ongoing/">21 août 2023 : INFO EDMONTON</Ext>
             </p>
@@ -118,24 +118,24 @@ export default function NewsPage() {
           <Photo x={807} y={62} w={412} h={618} src={`${IMG}captura-de-pantalla-2024-09-05-a-la-s-19.11.16-d95gaWvZgXF7EPk8.png`} alt="Info Edmonton — Fringe show recommendations 2023" />
 
           <Photo x={108} y={800} w={480} h={321} src={`${IMG}august-9-2023-photo-1-YbN9k2axXXcq0qrB.jpg`} alt="The Hysterical Ladies — Edmonton Fringe 2023" />
-          <Pos x={617} y={858} w={579}>
+          <Pos x={617} y={824} w={579}>
             <p className="text-[22px] md:text-[32px] leading-[1.3] font-bold italic text-white">
               <Ext href="https://www.stalbertgazette.com/2023-fringe-fest/fringe-review-the-catalogue-of-sexual-anxieties-7436547" className="no-underline">&quot;</Ext>Si vous vous êtes déjà demandé comment les femmes gèrent leur sexualité, ne manquez pas The Catalogue of Sexual Anxieties<Ext href="https://www.stalbertgazette.com/2023-fringe-fest/fringe-review-the-catalogue-of-sexual-anxieties-7436547" className="no-underline">.&quot;</Ext>
             </p>
           </Pos>
-          <Pos x={623} y={1031} w={581}>
+          <Pos x={623} y={1025} w={581}>
             <p className="text-[18px] md:text-[24px] font-semibold italic text-white">
               <Ext href="https://www.stalbertgazette.com/2023-fringe-fest/all-eyes-are-on-the-fringe-7406586">Publié le 24 août 2023 par St Albert Gazette</Ext>
             </p>
           </Pos>
 
           <Photo x={764} y={1185} w={377} h={583} src={`${IMG}a8c6a51a-1335-4650-a7fa-c187f25e41b8-mxB7NGMq1gfQkx22.JPEG`} alt="The Hysterical Ladies — St Albert Gazette" />
-          <Pos x={108} y={1412} w={579}>
+          <Pos x={108} y={1404} w={579}>
             <p className="text-[22px] md:text-[32px] leading-[1.3] font-bold text-white">
               &quot;Jouons à &apos;Qui est le déviant ?&quot;
             </p>
           </Pos>
-          <Pos x={108} y={1496} w={606}>
+          <Pos x={108} y={1490} w={606}>
             <p className="text-[18px] md:text-[24px] font-black italic text-white">
               <Ext href="https://12thnight.ca/2023/08/19/lets-play-whos-the-deviant-the-catalogue-of-sexual-anxieties-a-fringe-review/">Publié le 19 août 2023 par Liz Nichols:12thnight</Ext>
             </p>
