@@ -185,14 +185,15 @@ const en: SiteContent = {
     },
     successMessage: 'Message sent — we\'ll get back to you as soon as possible.',
     errorMessage:   'Something went wrong. Try again or write to us at manager@hystericalladies.net.',
-    address:      '29 ST3 Tour Cortina, 41 Rue du Disque, 75013 Paris',
+    address:      '29 ST3 TOUR CORTINA, 41 RUE DU DISQUE, 75013 PARIS',
     siret:        'SIRET 82398276400024',
     registration: 'PLATESV-D-2024-005680',
-    manager:      'Clémentine Marcès',
+    manager:      'Represented by Clémentine MARCES',
   },
   footer: {
     company:   'Au Haz Art',
-    devCredit: 'Site by QuaiLabs',
+    devCredit: 'Built and Designed with love by QuaiLabs',
+    copyright: '© 2025. Au-Haz-Art All rights reserved.',
   },
 }
 

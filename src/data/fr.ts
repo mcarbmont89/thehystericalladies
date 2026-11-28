@@ -248,7 +248,7 @@ const fr: SiteContent = {
     address:      '29 ST3 TOUR CORTINA, 41 RUE DU DISQUE, 75013 PARIS',
     siret:        'SIRET 82398276400024',
     registration: 'PLATESV-D-2024-005680',
-    manager:      'Représentée par Clémentine MARCÈS',
+    manager:      'Representée par Clémentine MARCES',
   },
   footer: {
     company:   'Au Haz Art',

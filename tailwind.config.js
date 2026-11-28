@@ -32,7 +32,7 @@ module.exports = {
         content: '1200px',
       },
       height: {
-        nav: '72px',
+        nav: '87px',
       },
       boxShadow: {
         card: '0 1px 3px rgba(0,0,0,.8), 0 1px 2px rgba(0,0,0,.6)',
