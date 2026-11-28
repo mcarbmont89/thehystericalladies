@@ -1,19 +1,7 @@
-# Language redirects — the site is French only (other languages via automatic translation)
-/en/about     /a-propos/   301
-/en/upcoming  /a-venir/    301
-/en/overview  /apercu/     301
-/en/news      /actualites/ 301
-/en/contact   /contact/    301
-/en/*         /            301
-/en           /            301
-/es/*         /            301
-/es           /            301
+# Language redirects (French lives at the root, as on the original)
 /fr    /       301
 /fr/*  /:splat 301
 
-# Trailing-slash normalisation (Cloudflare Pages handles this, belt-and-suspenders)
-/a-propos   /a-propos/  301
-/a-venir    /a-venir/   301
-/apercu     /apercu/    301
-/actualites /actualites/ 301
-/contact    /contact/   301
+# Old URL from an earlier version of this site
+/en/overview   /en/sneak-peek/  301
+/en/overview/  /en/sneak-peek/  301

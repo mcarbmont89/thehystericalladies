@@ -9,7 +9,7 @@ import '@fontsource/montserrat/700-italic.css'
 import '@fontsource/montserrat/900.css'
 import '@fontsource/montserrat/900-italic.css'
 import './globals.css'
-import AutoTranslate from '@/components/AutoTranslate'
+import LangRedirect from '@/components/LangRedirect'
 
 export const metadata: Metadata = {
   title: 'The Hysterical Ladies',
@@ -18,11 +18,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" style={{ ['--font-montserrat' as string]: "'Montserrat'" }}>
+    <html lang="fr" style={{ ['--font-montserrat' as string]: "'Montserrat'" }}>
+      <head><LangRedirect /></head>
       <body>
-        <a href="#main" className="skip-link">Skip to content</a>
+        <a href="#main" className="skip-link">Aller au contenu</a>
         {children}
-        <AutoTranslate />
       </body>
     </html>
   )

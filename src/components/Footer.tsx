@@ -1,8 +1,4 @@
-import type { SiteContent } from '@/data/types'
-
-interface Props {
-  content: SiteContent
-}
+import { FOOTER, type Lang } from '@/i18n/site'
 
 const SOCIALS = [
   {
@@ -23,8 +19,8 @@ const SOCIALS = [
 ]
 
 /** Footer measured on hystericalladies.net: red #D50C24, ~351px tall, two text columns + credit bottom right. */
-export default function Footer({ content }: Props) {
-  const { footer, contact } = content
+export default function Footer({ lang }: { lang: Lang }) {
+  const footer = FOOTER[lang]
   const arial = { fontFamily: 'Arial, Helvetica, sans-serif' }
 
   return (
@@ -36,12 +32,12 @@ export default function Footer({ content }: Props) {
         <div className="md:absolute md:left-0 md:top-[60px] md:w-[330px] xl:left-0">
           <a href="https://auhazart.vercel.app/" target="_blank" rel="noopener noreferrer"
             className="text-[26px] leading-[34px] font-semibold underline underline-offset-4">
-            {footer.company}
+            Au Haz Art
           </a>
-          <p className="mt-2 text-[14px] leading-[18px] uppercase max-w-[240px]" style={arial}>{contact.address}</p>
-          <p className="mt-2 text-[14px] leading-[18px]" style={arial}>{contact.siret}</p>
-          <p className="mt-2 text-[16px] leading-[22px]" style={arial}>{contact.registration}</p>
-          <p className="mt-2 text-[16px] leading-[24px]">{contact.manager}</p>
+          <p className="mt-2 text-[14px] leading-[18px] uppercase max-w-[240px]" style={arial}>29 ST3 TOUR CORTINA, 41 RUE DU DISQUE, 75013 PARIS</p>
+          <p className="mt-2 text-[14px] leading-[18px]" style={arial}>SIRET 82398276400024</p>
+          <p className="mt-2 text-[16px] leading-[22px]" style={arial}>PLATESV-D-2024-005680</p>
+          <p className="mt-2 text-[16px] leading-[24px]">{footer.manager}</p>
 
           <ul className="mt-7 flex items-center gap-10">
             {SOCIALS.map(s => (
@@ -62,7 +58,7 @@ export default function Footer({ content }: Props) {
         <div className="md:absolute md:left-[38.2%] md:top-[80px]">
           <p className="text-[14px] font-black uppercase">Connect</p>
           <p className="mt-5 text-[16px] leading-[25px]">
-            <a href="tel:+447737135135" className="underline underline-offset-2">+44 7737 135135</a>
+            <a href={`tel:${footer.phone[1]}`} className="underline underline-offset-2">{footer.phone[0]}</a>
           </p>
           <p className="text-[16px] leading-[25px]">
             <a href="tel:+33688078873" className="underline underline-offset-2">+33 6 88 07 88 73</a>
@@ -74,7 +70,7 @@ export default function Footer({ content }: Props) {
 
         {/* Credit, bottom right */}
         <p className="md:absolute md:right-0 md:bottom-[46px] text-[14px] md:text-right">
-          {footer.devCredit.replace(/QuaiLabs$/, '')}
+          {footer.devCredit}
           <a href="https://quailabs.tech/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">QuaiLabs</a>
         </p>
       </div>
