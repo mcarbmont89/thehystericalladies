@@ -9,6 +9,7 @@ import '@fontsource/montserrat/700-italic.css'
 import '@fontsource/montserrat/900.css'
 import '@fontsource/montserrat/900-italic.css'
 import './globals.css'
+import AutoTranslate from '@/components/AutoTranslate'
 
 export const metadata: Metadata = {
   title: 'The Hysterical Ladies',
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <a href="#main" className="skip-link">Aller au contenu</a>
         {children}
+        <AutoTranslate />
       </body>
     </html>
   )

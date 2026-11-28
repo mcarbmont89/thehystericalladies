@@ -31,3 +31,9 @@
   .section-dark { @apply bg-bg; }
   .section-red  { @apply bg-accent; }
 }
+
+/* Google Translate widget (auto-translation by browser language): hide its banner and hover tooltips */
+.skiptranslate iframe, iframe.skiptranslate, #goog-gt-tt, .goog-te-balloon-frame, .goog-te-spinner-pos { display: none !important; }
+body { top: 0 !important; position: static !important; }
+.goog-text-highlight { background: none !important; box-shadow: none !important; }
+font[style] { background: none !important; box-shadow: none !important; }

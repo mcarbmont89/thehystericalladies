@@ -1,4 +1,13 @@
-# Language redirects
+# Language redirects — the site is French only (other languages via automatic translation)
+/en/about     /a-propos/   301
+/en/upcoming  /a-venir/    301
+/en/overview  /apercu/     301
+/en/news      /actualites/ 301
+/en/contact   /contact/    301
+/en/*         /            301
+/en           /            301
+/es/*         /            301
+/es           /            301
 /fr    /       301
 /fr/*  /:splat 301
 
@@ -8,4 +17,3 @@
 /apercu     /apercu/    301
 /actualites /actualites/ 301
 /contact    /contact/   301
-/en         /en/        301
